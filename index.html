@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/site.css?v=202611252113">
+<link rel="stylesheet" href="assets/site.css?v=202612012230">
 </head>
 <body data-page="home">
 <nav id="nav"></nav>
@@ -27,7 +27,7 @@
   <canvas id="trace" aria-hidden="true"></canvas>
   <div class="wrap">
     <img class="logo" src="assets/cool-logo.webp" alt="COOL — Control &amp; Observer Optimization Lab">
-    <h1>From Mathematical Rigor to <span class="g">Real-World Motion.</span></h1>
+    <h1>From Mathematical Rigor to <span class="g"><span class="nobr">Real-World</span> Motion.</span></h1>
     <p class="lead">Control &amp; Observer Optimization Lab at Incheon National University. We design the “brain” of future mobility systems, from rigorous proofs to real-time hardware.</p>
     <div class="btns">
       <a class="btn solid" href="#research">Explore research</a>
@@ -128,10 +128,10 @@
           <img class="portrait" src="assets/img/director-1.jpg" alt="Prof. Sesun You">
           <span class="eyebrow" style="display:block;margin-top:22px">Director · Principal Investigator</span>
           <h3 style="margin-top:12px">Prof. Sesun You</h3>
-          <div class="kr">유세선</div>
+          <div class="kr" lang="ko">유세선</div>
         </div>
         <dl>
-          <dt>E-mail</dt><dd>yousesun@inu.ac.kr</dd>
+          <dt>E-mail</dt><dd><a href="mailto:yousesun@inu.ac.kr">yousesun@inu.ac.kr</a></dd>
           <dt>Office</dt><dd>Room 357, College of Engineering (Bldg. 8), Incheon National University</dd>
 <dt>Links</dt><dd class="links"><a href="https://scholar.google.com/citations?user=QCJGLIwAAAAJ&amp;hl=ko" target="_blank" rel="noopener">Google Scholar ↗</a><a href="https://www.youtube.com/@ctrltubekr" target="_blank" rel="noopener">YouTube ↗</a></dd>
         </dl>
@@ -178,7 +178,7 @@
     </div>
     <div class="covers" id="covers" aria-label="Selected papers"></div>
     <div class="preview">
-      <ol class="pubs fade-body" id="pubPreview" aria-label="Latest four articles"></ol>
+      <ol class="pubs fade-body" id="pubPreview" aria-label="Latest four articles" inert></ol>
       <div class="ellipsis" aria-hidden="true">···</div>
       <div class="more"><a class="btn solid" href="publications.html"><span>View all <span id="pubCount2"></span> articles</span><span class="arrow">→</span></a></div>
     </div>
@@ -192,7 +192,7 @@
       <h2>Registered patents.</h2>
     </div>
     <div class="preview">
-      <div class="patents fade-body" id="patentPreview"></div>
+      <div class="patents fade-body" id="patentPreview" inert></div>
       <div class="ellipsis" aria-hidden="true">···</div>
       <div class="more"><a class="btn solid" href="patents.html"><span>View all <span id="patentCount2"></span> patents</span><span class="arrow">→</span></a></div>
     </div>
@@ -216,7 +216,7 @@
         <div><b>Industry Leadership</b><span>Grow into an expert who leads the automotive, robotics, and defense industries.</span></div>
       </div>
       <span class="eyebrow">Contact Prof. Sesun You</span>
-      <div class="copy"><code id="mail">yousesun@inu.ac.kr</code><button type="button" id="copyBtn">Copy</button></div>
+      <div class="copy"><code id="mail"><a href="mailto:yousesun@inu.ac.kr">yousesun@inu.ac.kr</a></code><button type="button" id="copyBtn">Copy</button></div>
       <p style="font-size:14px;color:var(--muted);margin:12px 0 0">Room 357, Building 8, Incheon National University</p>
     </div>
   </div>
@@ -224,8 +224,8 @@
 </main>
 
 <footer id="footer"></footer>
-<script src="assets/data.js?v=202611252113"></script>
-<script src="assets/site.js?v=202611252113"></script>
+<script src="assets/data.js?v=202612012230"></script>
+<script src="assets/site.js?v=202612012230"></script>
 <script>
   document.getElementById("pubCount2").textContent = PUBS.length;
   document.getElementById("patentCount2").textContent = PATENTS.length;

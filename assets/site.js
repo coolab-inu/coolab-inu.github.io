@@ -20,10 +20,12 @@
       <ul>${NAV.map(([t, h, k]) => `<li><a class="l${k === page ? " on" : ""}" data-k="${k}" href="${h}"${k === page ? ' aria-current="page"' : ""}>${t}</a></li>`).join("")}</ul>
       <a class="cta" href="${home}#join">JOIN US</a></div>`;
   }
+  const main = document.querySelector("main");
+  if (main) { main.id = main.id || "main"; document.body.insertAdjacentHTML("afterbegin", `<a class="skip" href="#${main.id}">Skip to content</a>`); }
   const foot = $("footer");
   if (foot) foot.innerHTML = `<div class="wrap"><img src="assets/cool-logo.webp" alt="COOL">
     <div>Control &amp; Observer Optimization Lab · Department of Electronic Engineering, Incheon National University</div>
-    <div>Contact: yousesun@inu.ac.kr</div></div>`;
+    <div>Contact: <a href="mailto:yousesun@inu.ac.kr">yousesun@inu.ac.kr</a></div></div>`;
 
   /* ---------- people ---------- */
   const img = f => `assets/img/${f}`;
@@ -110,7 +112,7 @@
   }
 
   /* ---------- patents ---------- */
-  const patentCard = (p, i) => `<article class="patent"><span class="no">${String(i + 1).padStart(2, "0")}</span>
+  const patentCard = (p, i) => `<article class="patent" lang="ko"><span class="no">${String(i + 1).padStart(2, "0")}</span>
     <div><h3>${esc(p[0])}</h3><dl><dt>등록번호</dt><dd class="reg">${esc(p[1])}</dd><dt>발명자</dt><dd>${esc(p[2])}</dd></dl></div></article>`;
   if ($("patentPreview")) $("patentPreview").innerHTML = PATENTS.slice(0, 4).map(patentCard).join("");
   if ($("patentList")) $("patentList").innerHTML = PATENTS.map(patentCard).join("");
@@ -367,9 +369,19 @@
 
   /* ---------- research tabs ---------- */
   const tabs = [...document.querySelectorAll(".tab")];
-  tabs.forEach(t => t.addEventListener("click", () => tabs.forEach(o => {
-    o.setAttribute("aria-selected", o === t); $(o.getAttribute("aria-controls")).hidden = o !== t;
-  })));
+  const pick = t => tabs.forEach(o => {
+    const on = o === t; o.setAttribute("aria-selected", on); o.tabIndex = on ? 0 : -1; $(o.getAttribute("aria-controls")).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener("click", () => pick(t));
+    t.addEventListener("keydown", e => {
+      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      const k = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (k === undefined) return;
+      e.preventDefault(); const n = tabs[(k + tabs.length) % tabs.length]; pick(n); n.focus();
+    });
+  });
+  if (tabs.length) pick(tabs.find(t => t.getAttribute("aria-selected") === "true") || tabs[0]);
 
   /* ---------- copy e-mail ---------- */
   if ($("copyBtn")) $("copyBtn").addEventListener("click", async e => {
