@@ -118,6 +118,7 @@ const ALUMNI = [
 
 /* [no, authors, title, venue, doi, year, IF, JCR top %] */
 const PUBS = [
+  [26,"Kwankyun Byeon, Sesun You (Co-Corresponding Author), Jiwon Seo, Baoze Wei, Youngseop Son*, and Wonhee Kim*","Online Policy Iteration-Based Gain Autotuning Backstepping Control for PMSMs","Journal of Electrical Engineering & Technology, 2026","10.1007/s42835-026-03036-9",2026,"2.0",null],
   [25,"Jaeyun Yim, Junyeob Kim, Jeonghwan Gil, Sesun You, Frede Blaabjerg, Youngwoo Lee, Yonghao Gui, Wonhee Kim","Improved PV System Control Strategies to Reduce Power Management Costs in Nanogrids","IEEE Transactions on Sustainable Energy, vol. 17, no. 2, pp. 1059-1074, April 2026","10.1109/TSTE.2025.3606239",2026,"10.3",16.5],
   [24,"Gwanyeon Kim, Jonggeon Lim, Sesun You, Youngwoo Lee, Daehee Won, Yonghao Gui, Wonhee Kim*","Multilevel Conditional Disturbance Rejection Control for Satellite Attitude Tracking","IEEE Transactions on Aerospace and Electronic Systems, vol. 62, pp. 10234-10247, 2026","10.1109/TAES.2026.3689800",2026,"7.0",5.9],
   [23,"Junggyu Hwang, Sangshin Park, Myoung Hoon Lee, Sesun You* (Corresponding Author)","Real-Time Mass Estimation of Commercial Trucks Using a Wheel-Dynamics-Based Disturbance Observer with Data-Driven Parameter Optimization","Electronics 15 (17), 3859, 2026","",2026,"2.9",null],
