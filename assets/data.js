@@ -159,6 +159,8 @@ const PATENTS = [
 
 /* newest first: [year, date, text, photos, optional vertical focus % for the cover crop] */
 const NEWS = [
+  [2026,"2026.11.27","Undergraduate researchers of our lab won the Excellence Award in the URP category at the 40th EE Festival, Department of Electronics Engineering, Incheon National University.",["news-2026-11-27-1.jpg","news-2026-11-27-2.jpg","news-2026-11-27-3.jpg"]],
+  [2026,"2026.11.26 – 28","Members of our lab participated in the 2026 KIIS Fall Conference held at Kimpo University, Gimpo, and presented their research.",["news-2026-11-26-1.jpg","news-2026-11-26-2.jpg","news-2026-11-26-3.jpg"],45],
   [2026,"2026.11.20","Joint dinner with the Intelligent Control & Machine Learning Lab (ICML Lab, Prof. Myoung Hoon Lee) of the Department of Electrical Engineering, Incheon National University.",["news-2026-11-20-1.jpg","news-2026-11-20-2.jpg"],30],
   [2026,"2026.10.27 – 30","Prof. Sesun You attended ICCAS 2026, the 26th International Conference on Control, Automation and Systems, at Hotel Emisia Sapporo in Sapporo, Japan.",["news-2026-10-27-1.jpg","news-2026-10-27-2.jpg","news-2026-10-27-3.jpg","news-2026-10-27-4.jpg","news-2026-10-27-5.jpg"]],
   [2026,"2026.10.12","Lab tour: Prof. Hashimoto from the Department of Mechanical Engineering, Osaka Institute of Technology (OIT), Japan, visited our lab for a research meeting, a lab tour and lunch together.",["news-2026-10-12-1.jpg","news-2026-10-12-2.jpg","news-2026-10-12-3.jpg"]],
